@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sandal: sort your Mac’s files by asking</title>
+  <meta name="description" content="A Mac app that sorts your files when you ask in plain words. You check a preview first, and your files never leave your Mac.">
+  <meta name="theme-color" content="#0c1120">
+  <link rel="icon" href="images/icon.png">
+  <link rel="preload" href="fonts/BricolageGrotesque-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="wrap top">
+  <img src="images/logo.png" alt="" width="323" height="512">
+  <span>Sandal</span>
+</header>
+
+<main>
+  <section class="wrap split hero">
+    <div>
+      <h1>Your messy Downloads folder, sorted in one sentence.</h1>
+      <p class="lead">Just ask. Nothing moves until you say yes.</p>
+      <a class="button" href="Sandal.dmg" download>Download for Mac</a>
+      <p class="needs">Apple Silicon, macOS 27 or later</p>
+    </div>
+    <!-- Screenshot 1. When it's ready, replace the div with:
+         <img src="images/preview.png" alt="Sandal showing where 21 files would go, before moving them" width="960" height="1240"> -->
+    <figure class="shot">
+      <div class="space"><strong>Screenshot 1</strong>The preview, before anything moves</div>
+    </figure>
+  </section>
+
+  <section class="wrap split flip" aria-labelledby="how">
+    <div>
+      <h2 id="how">How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Type what you want</h3>
+          <p>Use your own words, like “put my receipts in Finances”.</p>
+        </li>
+        <li>
+          <h3>Check the preview</h3>
+          <p>You see where each file would go. Sandal can guess wrong, so untick anything that doesn’t belong.</p>
+        </li>
+        <li>
+          <h3>Approve it</h3>
+          <p>Only the files you ticked will move. If you change your mind, you can undo the move.</p>
+        </li>
+      </ol>
+    </div>
+    <!-- Screenshot 2. When it's ready, replace the div with:
+         <img src="images/done.png" alt="Sandal after moving 21 files into 6 folders, with an Undo button" width="960" height="1240"> -->
+    <figure class="shot">
+      <div class="space"><strong>Screenshot 2</strong>After the move, with Undo</div>
+    </figure>
+  </section>
+
+  <section class="wrap split" aria-labelledby="say">
+    <div>
+      <h2 id="say">What you can say</h2>
+      <dl class="examples">
+        <dt>sort by type</dt>
+        <dd>Puts loose files into folders like Documents, Images and Screenshots.</dd>
+        <dt>find duplicates</dt>
+        <dd>Finds exact copies, even if their names are different, and suggests which one to keep.</dd>
+        <dt>trash old screenshots</dt>
+        <dd>Lists the ones older than a year. You tick which go to the Trash, and you can get them back until you empty it.</dd>
+        <dt>put my receipts in Finances</dt>
+        <dd>Looks for receipts by name and moves them into that folder.</dd>
+        <dt>find files over 100 MB</dt>
+        <dd>Shows you what’s taking up space.</dd>
+      </dl>
+    </div>
+    <!-- Screenshot 3. When it's ready, replace the div with:
+         <img src="images/duplicates.png" alt="Sandal listing 3 extra copies and which file it would keep" width="960" height="1240"> -->
+    <figure class="shot">
+      <div class="space"><strong>Screenshot 3</strong>The duplicates it found</div>
+    </figure>
+  </section>
+
+  <section class="wrap private" aria-labelledby="private">
+    <h2 id="private">Your files stay on your Mac</h2>
+    <p>The AI runs on your Mac, and your files are never uploaded. The AI only reads your request and the names of your files, not what’s inside them. There’s no account to make.</p>
+  </section>
+
+  <section class="wrap install" aria-labelledby="install">
+    <h2 id="install">How to install it</h2>
+    <p class="warning"><strong>Your Mac will show a warning.</strong> Sandal isn’t registered with Apple yet, so Apple hasn’t checked it. Only continue if you trust where you got it.</p>
+    <ol class="steps">
+      <li>
+        <h3>Drag Sandal to Applications</h3>
+        <p><a href="Sandal.dmg" download>Download Sandal</a>, open the file, and drag the app onto the Applications folder.</p>
+      </li>
+      <li>
+        <h3>Try to open it once</h3>
+        <p>Open Sandal from Applications. Your Mac will block it. Close the message, and don’t move Sandal to the Trash.</p>
+      </li>
+      <li>
+        <h3>Click Open Anyway</h3>
+        <p>Go to System Settings, then Privacy &amp; Security. Scroll down, click Open Anyway next to Sandal, and confirm. After that, it opens normally.</p>
+      </li>
+      <li>
+        <h3>Set up Ollama</h3>
+        <p>Ollama is the free app that runs the AI on your Mac. Sandal gives you the link. On Ollama’s page, choose “Download manually”, drag Ollama to Applications and open it.</p>
+      </li>
+      <li>
+        <h3>Download the AI</h3>
+        <p>Go back to Sandal and download Fast. It’s 2 GB, and you only download it once.</p>
+      </li>
+    </ol>
+  </section>
+</main>
+
+<footer class="wrap">Made by Carlos.</footer>
+
+</body>
+</html>

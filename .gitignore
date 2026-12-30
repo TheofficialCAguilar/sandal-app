@@ -1,0 +1,7 @@
+.DS_Store
+
+# The download is too big for Git. It goes in a GitHub release instead.
+*.dmg
+
+# Notes and scripts that only Carlos needs
+local/
